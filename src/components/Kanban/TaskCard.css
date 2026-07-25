@@ -1,0 +1,52 @@
+.task-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid transparent;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  box-shadow: var(--shadow);
+  cursor: grab;
+  transition: box-shadow 0.15s ease;
+}
+
+.task-card.dragging {
+  box-shadow: 0 8px 20px rgba(16, 19, 26, 0.15);
+}
+
+.priority-border-high { border-left-color: #D64545; }
+.priority-border-medium { border-left-color: var(--color-accent); }
+.priority-border-low { border-left-color: #93A0B4; }
+
+.task-card-title {
+  font-size: 13.5px;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.task-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.task-card-date {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.task-card-avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
+  font-family: var(--font-display);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

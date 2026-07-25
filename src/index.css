@@ -1,0 +1,59 @@
+:root {
+  --color-bg: #F7F8FA;
+  --color-surface: #FFFFFF;
+  --color-border: #E4E7EC;
+  --color-text: #10131A;
+  --color-text-muted: #5B6472;
+
+  --color-primary: #2F6F5E;
+  --color-primary-light: #3E8C77;
+  --color-primary-dark: #255A4C;
+  --color-accent: #C97A3D;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --radius: 10px;
+  --shadow: 0 1px 3px rgba(16, 19, 26, 0.06), 0 1px 2px rgba(16, 19, 26, 0.04);
+}
+
+html.dark {
+  --color-bg: #0F1420;
+  --color-surface: #171D2E;
+  --color-border: #262E42;
+  --color-text: #E7E9EE;
+  --color-text-muted: #93A0B4;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+button {
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 999px;
+}

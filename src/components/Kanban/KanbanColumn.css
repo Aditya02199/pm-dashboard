@@ -1,0 +1,41 @@
+.kanban-column {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  width: 300px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 260px);
+}
+
+.kanban-column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.kanban-count {
+  background: var(--color-surface);
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: 11px;
+}
+
+.kanban-dropzone {
+  padding: 12px;
+  overflow-y: auto;
+  flex: 1;
+  transition: background-color 0.15s ease;
+}
+
+.kanban-dropzone.dragging-over {
+  background-color: rgba(47, 111, 94, 0.06);
+}
